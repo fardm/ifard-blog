@@ -155,6 +155,16 @@
   grid-template-columns: repeat(3, 1fr);
 }
 
+.callout[data-callout="grid-auto"] .callout-content {
+    align-items: stretch;
+}
+
+.callout[data-callout="grid-auto"] .callout-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 @media (max-width: 480px) {
     .callout[data-callout^="grid"] .callout-content {
         grid-template-columns: repeat(1, 1fr);

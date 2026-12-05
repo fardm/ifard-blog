@@ -1,5 +1,6 @@
 [
   "find-unlinked-files",
   "image-converter",
-  "multi-properties"
+  "multi-properties",
+  "obsidian-tidy-footnotes"
 ]
