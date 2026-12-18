@@ -16,9 +16,7 @@ permalink: sketchnotes
 کلمات و جملات معمولا ماندگاری بالایی در ذهن ما ندارند اما تصاویر و اشکال بصری ماندگاری بیشتری دارند. اسکچ‌‌نوت‌ها کمک می‌کنند مطالب را بیشتر به خاطر بسپاریم و مطمئن باشیم که به این زودی‌ها از ذهن‌مان پاک نمی‌شوند. 
 
 > [!grid-1-1]
-> ![[SketchStrategy2.webp]]
-> ![[sketchnotes-greta-thunberg-ted-talk.webp]]
-> ![[ben-james-sketchnote-1.webp]]
+> ![[SketchStrategy2.webp]] ![[sketchnotes-greta-thunberg-ted-talk.webp]] ![[ben-james-sketchnote-1.webp]]
 
 
 
