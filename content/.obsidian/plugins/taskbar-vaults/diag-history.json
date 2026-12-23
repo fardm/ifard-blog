@@ -1,0 +1,162 @@
+[
+  {
+    "ts": "2026-12-22T14:55:01.232Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-22269068.ico] kept=vault-icon-0f489280.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:02.298Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-0f489280.ico->vault-icon-23cbd8b2.ico changed=true bytes=61550"
+  },
+  {
+    "ts": "2026-12-22T14:55:02.313Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-0f489280.ico] kept=vault-icon-23cbd8b2.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:05.611Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-23cbd8b2.ico->vault-icon-6a256e9b.ico changed=true bytes=61113"
+  },
+  {
+    "ts": "2026-12-22T14:55:05.625Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-23cbd8b2.ico] kept=vault-icon-6a256e9b.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:08.609Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-6a256e9b.ico] kept=<none>"
+  },
+  {
+    "ts": "2026-12-22T14:55:10.360Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+file-missing+spec-mismatch plan=obsidian-tinted <none>->vault-icon-11a30c5b.ico changed=true bytes=60182"
+  },
+  {
+    "ts": "2026-12-22T14:55:12.582Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-11a30c5b.ico->vault-icon-a8735f23.ico changed=true bytes=63879"
+  },
+  {
+    "ts": "2026-12-22T14:55:12.598Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-11a30c5b.ico] kept=vault-icon-a8735f23.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:26.137Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-a8735f23.ico->vault-icon-6a256e9b.ico changed=true bytes=61113"
+  },
+  {
+    "ts": "2026-12-22T14:55:26.154Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-a8735f23.ico] kept=vault-icon-6a256e9b.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:29.541Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-6a256e9b.ico->vault-icon-279b97f9.ico changed=true bytes=61393"
+  },
+  {
+    "ts": "2026-12-22T14:55:29.556Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-6a256e9b.ico] kept=vault-icon-279b97f9.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:32.249Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-279b97f9.ico->vault-icon-23cbd8b2.ico changed=true bytes=61550"
+  },
+  {
+    "ts": "2026-12-22T14:55:32.264Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-279b97f9.ico] kept=vault-icon-23cbd8b2.ico"
+  },
+  {
+    "ts": "2026-12-22T14:55:36.566Z",
+    "event": "icon-rebuilt",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "reason=forced+spec-mismatch plan=obsidian-tinted vault-icon-23cbd8b2.ico->vault-icon-bdbb66f2.ico changed=true bytes=61985"
+  },
+  {
+    "ts": "2026-12-22T14:55:36.588Z",
+    "event": "icon-cleanup",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "removed=[vault-icon-23cbd8b2.ico] kept=vault-icon-bdbb66f2.ico"
+  },
+  {
+    "ts": "2026-12-22T16:01:06.126Z",
+    "event": "boot",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "mode=obsidian-default file=vault-icon-bdbb66f2.ico exists=true rev=0"
+  },
+  {
+    "ts": "2026-12-22T17:03:43.966Z",
+    "event": "boot",
+    "ver": "1.1.1",
+    "obs": "1.15.1",
+    "osBuild": "26100",
+    "detail": "mode=obsidian-default file=vault-icon-bdbb66f2.ico exists=true rev=0"
+  },
+  {
+    "ts": "2026-12-23T10:38:25.431Z",
+    "event": "boot",
+    "ver": "1.1.1",
+    "obs": "1.16.2",
+    "osBuild": "26100",
+    "detail": "mode=obsidian-default file=vault-icon-bdbb66f2.ico exists=true rev=0"
+  }
+]

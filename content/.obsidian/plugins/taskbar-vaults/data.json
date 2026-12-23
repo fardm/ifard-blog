@@ -1,0 +1,20 @@
+{
+  "settingsVersion": 1,
+  "language": "auto",
+  "enabled": true,
+  "displayNameOverride": "",
+  "iconMode": "obsidian-default",
+  "obsidianOverlay": "none",
+  "obsidianHueRotate": 130,
+  "badgeText": "",
+  "badgeBgColor": "",
+  "badgeFgColor": "#ffffff",
+  "badgeShape": "rounded",
+  "customImageFit": "contain",
+  "customIconSourceName": "",
+  "customIconVersion": 0,
+  "activeIconFilename": "vault-icon-bdbb66f2.ico",
+  "activeIconSpecHash": "eda05fd2e9c6",
+  "appIdRevision": 0,
+  "applyToPopouts": true
+}
